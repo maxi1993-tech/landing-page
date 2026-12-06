@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+
+# Ajouts d'init-project : secrets, maquettes et vidÃ©os (plan 1.4)
+.env*
+*.fig
+*.sketch
+*.xd
+*.mp4
+*.mov
